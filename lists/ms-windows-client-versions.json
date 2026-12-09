@@ -3,6 +3,13 @@
     "Key": "1809",
     "Value": [
       {
+        "Build": "17763.9623",
+        "Date": "2026/12/08",
+        "KB": "KB5134640",
+        "OutOfBand": false,
+        "Preview": false
+      },
+      {
         "Build": "17763.9488",
         "Date": "2026/11/13",
         "KB": "KB5136490",
@@ -2190,6 +2197,13 @@
     "Key": "2016",
     "Value": [
       {
+        "Build": "14393.9782",
+        "Date": "2026/12/08",
+        "KB": "KB5134786",
+        "OutOfBand": false,
+        "Preview": false
+      },
+      {
         "Build": "14393.9688",
         "Date": "2026/11/10",
         "KB": "KB5131291",
@@ -3560,6 +3574,13 @@
   {
     "Key": "2019",
     "Value": [
+      {
+        "Build": "17763.9623",
+        "Date": "2026/12/08",
+        "KB": "KB5134640",
+        "OutOfBand": false,
+        "Preview": false
+      },
       {
         "Build": "17763.9488",
         "Date": "2026/11/13",
